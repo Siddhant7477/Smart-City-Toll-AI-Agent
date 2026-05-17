@@ -23,7 +23,14 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-API_KEY = "AIzaSyACPC_LD9qYt64oK6YFcuNrULF2MiO5wvQ"
+
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+API_KEY = os.getenv("AIzaSyACPC_LD9qYt64oK6YFcuNrULF2MiO5wvQ")
+
 google_llm = GoogleGenAI(model="gemini-2.5-flash", api_key=API_KEY)
 google_embed = GoogleGenAIEmbedding(model="models/text-embedding-004", api_key=API_KEY)
 
