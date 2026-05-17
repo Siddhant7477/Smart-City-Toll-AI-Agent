@@ -1,0 +1,4 @@
+timestamp,speed_kmh,speed_limit,location,zone_type,honking_detected,parking_violation
+2024-01-15 08:30:00,85,60,MG Road Toll Gate,urban,False,False
+2024-01-15 08:32:00,110,80,Expressway Zone,expressway,False,False
+2024-01-15 08:33:00,60,60,Silent Hospital Zone,silent_zone,True,False
