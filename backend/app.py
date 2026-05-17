@@ -29,7 +29,7 @@ import os
 
 load_dotenv()
 
-API_KEY = os.getenv("AIzaSyACPC_LD9qYt64oK6YFcuNrULF2MiO5wvQ")
+API_KEY = os.getenv("GOOGLE_API_KEY")
 
 google_llm = GoogleGenAI(model="gemini-2.5-flash", api_key=API_KEY)
 google_embed = GoogleGenAIEmbedding(model="models/text-embedding-004", api_key=API_KEY)
